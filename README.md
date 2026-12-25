@@ -28,8 +28,10 @@ I'm a first-year Computer Science student at the University of Milan, passionate
 
 ---
 
+<!--
 ## 📫 Connect With Me
 
 Have a question or an idea for a project? Feel free to drop me an email!
 
-[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:vhq8w6ktx@mozmail.com)
+[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:REDACTED)
+-->
