@@ -1,24 +1,22 @@
-# Hi, I'm Francy 👋
+# Hi, I'm Francy! 👋
 
-### Exploring the World of Code
+Welcome to my GitHub profile!<br>
+I'm a first-year Computer Science student at the University of Milan, passionate about programming and understanding how things work under the hood. I'm currently exploring different areas of computer science and turning what I learn into practice.
 
-First-year Computer Science student at the University of Milan, passionate about programming and understanding how things work under the hood. Currently exploring different areas of computer science and turning what I learn into practice.
+---
 
-## 🛠️ Technologies & Tools
+## 🛠️ Tech Stack
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![UML](https://img.shields.io/badge/UML-4B8BBE?style=for-the-badge)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+**Languages I Like To Use**<br>
+`Java` • `JavaScript` • `C++` • `PHP` • `SQL` • `HTML` 
 
-## 🌱 Currently Learning
+**IoT & Hardware:**<br>
+`Arduino` • `ESP32`
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![VHDL](https://img.shields.io/badge/VHDL-5B2C83?style=for-the-badge)
+**Other Tools:**<br>
+`Git` • `UML`
+
+---
 
 ## 🐍 Activity of this Year
 
@@ -28,7 +26,10 @@ First-year Computer Science student at the University of Milan, passionate about
   <img alt="github-snake" src="https://raw.githubusercontent.com/Francy-Coder/Francy-Coder/output/github-snake.svg" />
 </picture>
 
-<!-- 
-## 🎏 My Koi
-<img src="koi/koi.gif" width="600" alt="My koi" />
--->
+---
+
+## 📫 Connect With Me
+
+Have a question or an idea for a project? Feel free to drop me an email!
+
+[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:vhq8w6ktx@mozmail.com)
